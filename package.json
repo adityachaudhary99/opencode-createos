@@ -22,7 +22,9 @@
     "dev": "tsc --watch"
   },
   "dependencies": {
-    "@opencode-ai/plugin": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@opencode-ai/plugin": "^1.0.0",
+    "eventsource": "^4.1.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",

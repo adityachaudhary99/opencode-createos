@@ -59,7 +59,7 @@ export interface CreateProjectInput {
   source?: {
     vcsName: string
     vcsRepoId: string
-    vcsOwnerId?: string
+    vcsInstallationId?: string
   }
   settings: {
     runtime: string

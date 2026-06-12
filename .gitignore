@@ -2,3 +2,9 @@ node_modules/
 dist/
 .env
 *.tsbuildinfo
+
+# MCP/debug scratch (iterative debugging scripts)
+mcp-*.mjs
+
+# One-off demo scripts
+redeploy-demo.*

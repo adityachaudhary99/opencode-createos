@@ -158,7 +158,7 @@ export const deploy = tool({
           ? {
               vcsName: "github",
               vcsRepoId: args.vcsRepoId!,
-              vcsOwnerId: args.vcsInstallationId!,
+              vcsInstallationId: args.vcsInstallationId!,
             }
           : undefined,
       settings: {
